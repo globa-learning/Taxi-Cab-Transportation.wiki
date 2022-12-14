@@ -1,0 +1,17 @@
+The Taxicab business is taken very seriously in London or any other major town, as you might imagine and there are a few things you need to know about it. The most important thing that we will address at this moment is the fact that there are two different types of taxicab and while they perform the same basic function they are in fact as different as night and day.
+
+The first and most common type of taxi on the road is the hackney carriage. These were originally horse-drawn, but later on they moved to petrol. The biggest advantage of these cabs is that they can be easily hailed from the street. In order for one to drive a hackney cab they must have an intimate knowledge of London that transcends even the most sophisticated of GPS technology.
+
+What we are here to discuss today however are minicabs, commonly known as private hire taxis. But what makes these different from your standard taxis? Well believe it or not there is actually quite a bit and for this reason you may find that you do not prefer private hire taxis. If you are thinking of running your own taxi service however, you will need to look into an insurance policy.
+
+There are some important points to remember before getting in a [maxicab](https://maxicabtaxisingapore.sg/) which can help you in the long run. Taxi aggregators have mushroomed everywhere in the last few months and the idea of a taxi service is suddenly incomplete unless it is also the nearest and locally available service.
+
+In the case of private hire, you will be a bit limited. Certain cabs will be licensed to carry a set number of people and you must adhere to this, but more importantly, minicab's cannot be hailed from the street. Rather, they are parked at a specific location or even at the taxicab's headquarters. A customer will call the cab service, request a cab and it will be dispatched to their location.
+
+There are benefits to minicabs of course, one of which is the fact that minicab insurance is much cheaper than that of the public taxi cabs. In addition to that the cabs tend to stay in much better condition simply because they do not sit on public streets. While these cabs may be called remotely, they will typically be given a designated area in which they can park during pick-ups.
+
+These restrictions will lead to problems of course, the most common being the fact that there will be days with absolutely no business. Luckily you can still advertise and you can still spread word of your service so that at some point you will gain the customers you need. In addition to that you can list your name in the phone book so that people will most likely call your service when they are looking for a cab.
+
+There are plenty of websites featuring minicab insurance as you will find and you will want to take care in finding a policy that works well for you. There are policies that provide not only collision insurance, but also public liability cover and that is most definitely something that you can use in the days ahead. These are a few of the things you will need to know about obtaining insurance for your minicab. The most important thing to remember is safety on the road and with the right insurance, you're sure to achieve it.
+
+There is no better way to see all the fascinating sights in Singapore than in a Maxi Cab. A [Maxi Cab](https://maxicabtaxisingapore.sg/) is a seven-seat taxi that is available 24 hours a day and will take visitors to the places they want to see.
